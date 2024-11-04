@@ -27,8 +27,10 @@ SELECT * FROM Departments;
 SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Employees INNER JOIN Departments ON Employees.DeptID = Departments.DeptID;
 ![Screenshot (19)](https://github.com/user-attachments/assets/652da6ae-89c5-4882-99d0-9ccc6a9df129)
 LEFT JOIN
+
 SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Employees LEFT JOIN Departments ON Employees.DeptID = Departments.DeptID;
 ![Screenshot (21)](https://github.com/user-attachments/assets/9ad26b42-ede0-4cd5-9812-0b67151f4c0d)
 RIGHT JOIN
+
 SELECT Employees.Name AS Employee, Departments.DeptName AS Department FROM Employees RIGHT JOIN Departments ON Employees.DeptID = Departments.DeptID;
 ![Screenshot (23)](https://github.com/user-attachments/assets/6b2c95ac-7105-4b8a-9436-7f92222a5ce7)
